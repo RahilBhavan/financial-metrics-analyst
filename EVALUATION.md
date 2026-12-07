@@ -1,6 +1,6 @@
 # Evaluation record
 
-This file records the 1,226-case source and intent evaluation (947 before cash-flow coverage), the SDK check and their reproduction commands. The agent's 50-task evaluation is in [docs/treasury-agent.md](docs/treasury-agent.md).
+This file records the current 2,736-case source and intent evaluation, the SDK check and their reproduction commands. The earlier 947- and 1,226-case results are retained below. The agent's 50-task evaluation is in [docs/treasury-agent.md](docs/treasury-agent.md).
 
 **T3-native completion, 26 October 2026.** Six integration questions passed through a T3-hosted Codex model using direct local calls, without a model API key or project MCP setup (`reports/t3-smoke.json`). The requests are saved in `evals/t3-requests.json` and replayed in CI without a model call. Direct-path tests deny network/subprocess events and remove model keys. The native evidence command re-executes calls rather than accepting model-supplied results or prose.
 
