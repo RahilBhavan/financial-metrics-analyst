@@ -62,7 +62,7 @@ More commands:
 python3 -B -m financial_metrics analyze --ticker NVDA --as-of 2026-02-25   # every reviewed NVIDIA year
 python3 -B -m financial_metrics analyze --ticker NVDA --quarter Q2          # latest reviewed Q2, labeled Q2 FY2027
 python3 -B -m financial_metrics ask 'Microsoft profit 2025'   # needs_clarification, exit 3
-python3 -B -m financial_metrics.evaluate                      # 1,226 cases; rewrites files in reports/
+python3 -B -m financial_metrics.evaluate                      # 2,736 cases; rewrites files in reports/
 ```
 
 To use the server from an MCP host, point the host's stdio configuration at `server_stdio.py` (it also works under `python -P`), or run `pip install -e .` for `financial-metrics` and `financial-metrics-mcp` commands. Use an editable install: the snapshots in `data/` are not packaged. See [docs/mcp-server.md](docs/mcp-server.md) for the configuration and the SDK check, which needs Python 3.10 or newer and `requirements-sdk-test.txt`.
@@ -106,7 +106,7 @@ For normal use, open the project in T3 and ask a question. `AGENTS.md` and the p
 - [docs/mcp-server.md](docs/mcp-server.md): protocol, tool list, host configuration and the SDK interoperability check.
 - [docs/treasury-agent.md](docs/treasury-agent.md): the agent loop, the number gate, the treasury tools and the 50-task evaluation with known failures.
 - [docs/issuer-expansion-research.md](docs/issuer-expansion-research.md): primary-source evidence for Microsoft FY2026 and NVIDIA.
-- [EVALUATION.md](EVALUATION.md): the 1,226-case evaluation by group, reproduction commands and remaining limits.
+- [EVALUATION.md](EVALUATION.md): the current evaluation, earlier benchmarks, reproduction commands and remaining limits.
 - [WALKTHROUGH.md](WALKTHROUGH.md): one answer traced through the code, in reading order.
 - [IMPROVEMENT-PLAN.md](docs/IMPROVEMENT-PLAN.md): the September 2026 reliability plan and its completion evidence.
 
